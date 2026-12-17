@@ -1,0 +1,17 @@
+{
+  "name": "queue-warm-bestie",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "remotion studio src/index.tsx",
+    "render": "remotion render src/index.tsx QueueBestie ../output/queue-v5/queue.mp4 --concurrency=3 --crf=16 --audio-bitrate=224k --license-key=free-license"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/media": "4.0.549",
+    "@remotion/captions": "4.0.549",
+    "remotion": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

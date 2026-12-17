@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>代码观察人类 · 互动实验</title>
+<link rel="stylesheet" href="app.css">
+<header><b><span>✳</span> 代码观察人类</b><nav aria-label="实验"><button data-id="0">01 人生周历</button><button data-id="1">02 排队</button><button data-id="2">03 一块钱</button></nav></header>
+<main>
+<section><small id="issue"></small><h1></h1>
+<div id="params"></div>
+<div id="actions"><button id="go"></button><button id="reset" title="恢复初始设置" aria-label="恢复初始设置"><img src="icons/rotate-ccw.svg" alt=""></button></div>
+<p id="info"></p><aside id="result" aria-live="polite"></aside>
+</section>
+<figure><canvas width="1080" height="1440" id="canvas" role="img" aria-label="实验结果"></canvas></figure>
+</main>
+<script src="model.js"></script><script src="art.js"></script><script src="app.js"></script></html>

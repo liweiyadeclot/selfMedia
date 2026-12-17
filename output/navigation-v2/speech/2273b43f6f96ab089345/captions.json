@@ -1,0 +1,2046 @@
+[
+  {
+    "text": "导",
+    "startMs": 42,
+    "endMs": 209,
+    "timestampMs": 125,
+    "confidence": null
+  },
+  {
+    "text": "航",
+    "startMs": 209,
+    "endMs": 376,
+    "timestampMs": 293,
+    "confidence": null
+  },
+  {
+    "text": "说",
+    "startMs": 376,
+    "endMs": 502,
+    "timestampMs": 439,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 502,
+    "endMs": 544,
+    "timestampMs": 523,
+    "confidence": null
+  },
+  {
+    "text": "过",
+    "startMs": 544,
+    "endMs": 837,
+    "timestampMs": 690,
+    "confidence": null
+  },
+  {
+    "text": "桥",
+    "startMs": 837,
+    "endMs": 1255,
+    "timestampMs": 1046,
+    "confidence": null
+  },
+  {
+    "text": "能",
+    "startMs": 1255,
+    "endMs": 1464,
+    "timestampMs": 1359,
+    "confidence": null
+  },
+  {
+    "text": "省",
+    "startMs": 1464,
+    "endMs": 1631,
+    "timestampMs": 1548,
+    "confidence": null
+  },
+  {
+    "text": "十",
+    "startMs": 1631,
+    "endMs": 1799,
+    "timestampMs": 1715,
+    "confidence": null
+  },
+  {
+    "text": "分",
+    "startMs": 1799,
+    "endMs": 1966,
+    "timestampMs": 1882,
+    "confidence": null
+  },
+  {
+    "text": "钟",
+    "startMs": 1966,
+    "endMs": 2133,
+    "timestampMs": 2050,
+    "confidence": null
+  },
+  {
+    "text": "。",
+    "startMs": 2133,
+    "endMs": 2259,
+    "timestampMs": 2196,
+    "confidence": null
+  },
+  {
+    "text": "我",
+    "startMs": 2259,
+    "endMs": 2510,
+    "timestampMs": 2384,
+    "confidence": null
+  },
+  {
+    "text": "一",
+    "startMs": 2510,
+    "endMs": 2803,
+    "timestampMs": 2656,
+    "confidence": null
+  },
+  {
+    "text": "拐",
+    "startMs": 2803,
+    "endMs": 2928,
+    "timestampMs": 2865,
+    "confidence": null
+  },
+  {
+    "text": "上",
+    "startMs": 2928,
+    "endMs": 3095,
+    "timestampMs": 3012,
+    "confidence": null
+  },
+  {
+    "text": "桥",
+    "startMs": 3095,
+    "endMs": 3221,
+    "timestampMs": 3158,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 3221,
+    "endMs": 3263,
+    "timestampMs": 3242,
+    "confidence": null
+  },
+  {
+    "text": "怎",
+    "startMs": 3263,
+    "endMs": 3807,
+    "timestampMs": 3535,
+    "confidence": null
+  },
+  {
+    "text": "么",
+    "startMs": 3807,
+    "endMs": 3932,
+    "timestampMs": 3869,
+    "confidence": null
+  },
+  {
+    "text": "全",
+    "startMs": 3932,
+    "endMs": 4016,
+    "timestampMs": 3974,
+    "confidence": null
+  },
+  {
+    "text": "城",
+    "startMs": 4016,
+    "endMs": 4225,
+    "timestampMs": 4120,
+    "confidence": null
+  },
+  {
+    "text": "都",
+    "startMs": 4225,
+    "endMs": 4434,
+    "timestampMs": 4329,
+    "confidence": null
+  },
+  {
+    "text": "在",
+    "startMs": 4434,
+    "endMs": 4518,
+    "timestampMs": 4476,
+    "confidence": null
+  },
+  {
+    "text": "这",
+    "startMs": 4518,
+    "endMs": 4685,
+    "timestampMs": 4601,
+    "confidence": null
+  },
+  {
+    "text": "儿",
+    "startMs": 4685,
+    "endMs": 4769,
+    "timestampMs": 4727,
+    "confidence": null
+  },
+  {
+    "text": "？",
+    "startMs": 4769,
+    "endMs": 4810,
+    "timestampMs": 4790,
+    "confidence": null
+  },
+  {
+    "text": "合",
+    "startMs": 4810,
+    "endMs": 5229,
+    "timestampMs": 5020,
+    "confidence": null
+  },
+  {
+    "text": "着",
+    "startMs": 5229,
+    "endMs": 5354,
+    "timestampMs": 5292,
+    "confidence": null
+  },
+  {
+    "text": "这",
+    "startMs": 5354,
+    "endMs": 5480,
+    "timestampMs": 5417,
+    "confidence": null
+  },
+  {
+    "text": "条",
+    "startMs": 5480,
+    "endMs": 5605,
+    "timestampMs": 5542,
+    "confidence": null
+  },
+  {
+    "text": "近",
+    "startMs": 5605,
+    "endMs": 5773,
+    "timestampMs": 5689,
+    "confidence": null
+  },
+  {
+    "text": "路",
+    "startMs": 5773,
+    "endMs": 5982,
+    "timestampMs": 5877,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 5982,
+    "endMs": 6024,
+    "timestampMs": 6003,
+    "confidence": null
+  },
+  {
+    "text": "它",
+    "startMs": 6024,
+    "endMs": 6400,
+    "timestampMs": 6212,
+    "confidence": null
+  },
+  {
+    "text": "是",
+    "startMs": 6400,
+    "endMs": 6525,
+    "timestampMs": 6463,
+    "confidence": null
+  },
+  {
+    "text": "群",
+    "startMs": 6525,
+    "endMs": 6651,
+    "timestampMs": 6588,
+    "confidence": null
+  },
+  {
+    "text": "发",
+    "startMs": 6651,
+    "endMs": 6860,
+    "timestampMs": 6756,
+    "confidence": null
+  },
+  {
+    "text": "的",
+    "startMs": 6860,
+    "endMs": 6902,
+    "timestampMs": 6881,
+    "confidence": null
+  },
+  {
+    "text": "啊",
+    "startMs": 6902,
+    "endMs": 7195,
+    "timestampMs": 7048,
+    "confidence": null
+  },
+  {
+    "text": "？",
+    "startMs": 7195,
+    "endMs": 7237,
+    "timestampMs": 7216,
+    "confidence": null
+  },
+  {
+    "text": "我",
+    "startMs": 7237,
+    "endMs": 8031,
+    "timestampMs": 7634,
+    "confidence": null
+  },
+  {
+    "text": "写",
+    "startMs": 8031,
+    "endMs": 8241,
+    "timestampMs": 8136,
+    "confidence": null
+  },
+  {
+    "text": "了",
+    "startMs": 8241,
+    "endMs": 8366,
+    "timestampMs": 8303,
+    "confidence": null
+  },
+  {
+    "text": "段",
+    "startMs": 8366,
+    "endMs": 8450,
+    "timestampMs": 8408,
+    "confidence": null
+  },
+  {
+    "text": "代",
+    "startMs": 8450,
+    "endMs": 8659,
+    "timestampMs": 8554,
+    "confidence": null
+  },
+  {
+    "text": "码",
+    "startMs": 8659,
+    "endMs": 8826,
+    "timestampMs": 8742,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 8826,
+    "endMs": 8868,
+    "timestampMs": 8847,
+    "confidence": null
+  },
+  {
+    "text": "让",
+    "startMs": 8868,
+    "endMs": 9328,
+    "timestampMs": 9098,
+    "confidence": null
+  },
+  {
+    "text": "一",
+    "startMs": 9328,
+    "endMs": 9495,
+    "timestampMs": 9412,
+    "confidence": null
+  },
+  {
+    "text": "百",
+    "startMs": 9495,
+    "endMs": 9621,
+    "timestampMs": 9558,
+    "confidence": null
+  },
+  {
+    "text": "辆",
+    "startMs": 9621,
+    "endMs": 9746,
+    "timestampMs": 9684,
+    "confidence": null
+  },
+  {
+    "text": "车",
+    "startMs": 9746,
+    "endMs": 9956,
+    "timestampMs": 9851,
+    "confidence": null
+  },
+  {
+    "text": "同",
+    "startMs": 9956,
+    "endMs": 10207,
+    "timestampMs": 10081,
+    "confidence": null
+  },
+  {
+    "text": "时",
+    "startMs": 10207,
+    "endMs": 10374,
+    "timestampMs": 10290,
+    "confidence": null
+  },
+  {
+    "text": "出",
+    "startMs": 10374,
+    "endMs": 10541,
+    "timestampMs": 10458,
+    "confidence": null
+  },
+  {
+    "text": "发",
+    "startMs": 10541,
+    "endMs": 10667,
+    "timestampMs": 10604,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 10667,
+    "endMs": 10708,
+    "timestampMs": 10688,
+    "confidence": null
+  },
+  {
+    "text": "去",
+    "startMs": 10708,
+    "endMs": 11169,
+    "timestampMs": 10939,
+    "confidence": null
+  },
+  {
+    "text": "同",
+    "startMs": 11169,
+    "endMs": 11336,
+    "timestampMs": 11252,
+    "confidence": null
+  },
+  {
+    "text": "一",
+    "startMs": 11336,
+    "endMs": 11503,
+    "timestampMs": 11420,
+    "confidence": null
+  },
+  {
+    "text": "个",
+    "startMs": 11503,
+    "endMs": 11629,
+    "timestampMs": 11566,
+    "confidence": null
+  },
+  {
+    "text": "地",
+    "startMs": 11629,
+    "endMs": 11712,
+    "timestampMs": 11671,
+    "confidence": null
+  },
+  {
+    "text": "方",
+    "startMs": 11712,
+    "endMs": 11880,
+    "timestampMs": 11796,
+    "confidence": null
+  },
+  {
+    "text": "。",
+    "startMs": 11880,
+    "endMs": 12047,
+    "timestampMs": 11963,
+    "confidence": null
+  },
+  {
+    "text": "就",
+    "startMs": 12340,
+    "endMs": 12507,
+    "timestampMs": 12424,
+    "confidence": null
+  },
+  {
+    "text": "两",
+    "startMs": 12507,
+    "endMs": 12675,
+    "timestampMs": 12591,
+    "confidence": null
+  },
+  {
+    "text": "条",
+    "startMs": 12675,
+    "endMs": 12800,
+    "timestampMs": 12737,
+    "confidence": null
+  },
+  {
+    "text": "路",
+    "startMs": 12800,
+    "endMs": 13009,
+    "timestampMs": 12905,
+    "confidence": null
+  },
+  {
+    "text": "。",
+    "startMs": 13009,
+    "endMs": 13176,
+    "timestampMs": 13093,
+    "confidence": null
+  },
+  {
+    "text": "走",
+    "startMs": 13176,
+    "endMs": 13511,
+    "timestampMs": 13344,
+    "confidence": null
+  },
+  {
+    "text": "外",
+    "startMs": 13511,
+    "endMs": 13678,
+    "timestampMs": 13595,
+    "confidence": null
+  },
+  {
+    "text": "环",
+    "startMs": 13678,
+    "endMs": 13846,
+    "timestampMs": 13762,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 13846,
+    "endMs": 13888,
+    "timestampMs": 13867,
+    "confidence": null
+  },
+  {
+    "text": "二",
+    "startMs": 13888,
+    "endMs": 14264,
+    "timestampMs": 14076,
+    "confidence": null
+  },
+  {
+    "text": "十",
+    "startMs": 14264,
+    "endMs": 14557,
+    "timestampMs": 14410,
+    "confidence": null
+  },
+  {
+    "text": "分",
+    "startMs": 14557,
+    "endMs": 14682,
+    "timestampMs": 14620,
+    "confidence": null
+  },
+  {
+    "text": "钟",
+    "startMs": 14682,
+    "endMs": 14808,
+    "timestampMs": 14745,
+    "confidence": null
+  },
+  {
+    "text": "。",
+    "startMs": 14808,
+    "endMs": 15017,
+    "timestampMs": 14912,
+    "confidence": null
+  },
+  {
+    "text": "过",
+    "startMs": 15306,
+    "endMs": 15473,
+    "timestampMs": 15389,
+    "confidence": null
+  },
+  {
+    "text": "桥",
+    "startMs": 15473,
+    "endMs": 15599,
+    "timestampMs": 15536,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 15599,
+    "endMs": 15640,
+    "timestampMs": 15620,
+    "confidence": null
+  },
+  {
+    "text": "十",
+    "startMs": 15640,
+    "endMs": 15975,
+    "timestampMs": 15808,
+    "confidence": null
+  },
+  {
+    "text": "分",
+    "startMs": 15975,
+    "endMs": 16393,
+    "timestampMs": 16184,
+    "confidence": null
+  },
+  {
+    "text": "钟",
+    "startMs": 16393,
+    "endMs": 16561,
+    "timestampMs": 16477,
+    "confidence": null
+  },
+  {
+    "text": "。",
+    "startMs": 16561,
+    "endMs": 16686,
+    "timestampMs": 16623,
+    "confidence": null
+  },
+  {
+    "text": "你",
+    "startMs": 16686,
+    "endMs": 16979,
+    "timestampMs": 16833,
+    "confidence": null
+  },
+  {
+    "text": "选",
+    "startMs": 16979,
+    "endMs": 17146,
+    "timestampMs": 17063,
+    "confidence": null
+  },
+  {
+    "text": "哪",
+    "startMs": 17146,
+    "endMs": 17314,
+    "timestampMs": 17230,
+    "confidence": null
+  },
+  {
+    "text": "条",
+    "startMs": 17314,
+    "endMs": 17397,
+    "timestampMs": 17356,
+    "confidence": null
+  },
+  {
+    "text": "？",
+    "startMs": 17397,
+    "endMs": 17439,
+    "timestampMs": 17418,
+    "confidence": null
+  },
+  {
+    "text": "我",
+    "startMs": 17439,
+    "endMs": 17732,
+    "timestampMs": 17586,
+    "confidence": null
+  },
+  {
+    "text": "肯",
+    "startMs": 17732,
+    "endMs": 18150,
+    "timestampMs": 17941,
+    "confidence": null
+  },
+  {
+    "text": "定",
+    "startMs": 18150,
+    "endMs": 18318,
+    "timestampMs": 18234,
+    "confidence": null
+  },
+  {
+    "text": "过",
+    "startMs": 18318,
+    "endMs": 18485,
+    "timestampMs": 18401,
+    "confidence": null
+  },
+  {
+    "text": "桥",
+    "startMs": 18485,
+    "endMs": 18652,
+    "timestampMs": 18569,
+    "confidence": null
+  },
+  {
+    "text": "啊",
+    "startMs": 18652,
+    "endMs": 18861,
+    "timestampMs": 18757,
+    "confidence": null
+  },
+  {
+    "text": "。",
+    "startMs": 18861,
+    "endMs": 18903,
+    "timestampMs": 18882,
+    "confidence": null
+  },
+  {
+    "text": "巧",
+    "startMs": 18903,
+    "endMs": 19363,
+    "timestampMs": 19133,
+    "confidence": null
+  },
+  {
+    "text": "了",
+    "startMs": 19363,
+    "endMs": 19572,
+    "timestampMs": 19468,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 19572,
+    "endMs": 19614,
+    "timestampMs": 19593,
+    "confidence": null
+  },
+  {
+    "text": "另",
+    "startMs": 19614,
+    "endMs": 20033,
+    "timestampMs": 19823,
+    "confidence": null
+  },
+  {
+    "text": "外",
+    "startMs": 20033,
+    "endMs": 20200,
+    "timestampMs": 20116,
+    "confidence": null
+  },
+  {
+    "text": "九",
+    "startMs": 20200,
+    "endMs": 20367,
+    "timestampMs": 20284,
+    "confidence": null
+  },
+  {
+    "text": "十",
+    "startMs": 20367,
+    "endMs": 20493,
+    "timestampMs": 20430,
+    "confidence": null
+  },
+  {
+    "text": "九",
+    "startMs": 20493,
+    "endMs": 20618,
+    "timestampMs": 20556,
+    "confidence": null
+  },
+  {
+    "text": "个",
+    "startMs": 20618,
+    "endMs": 20744,
+    "timestampMs": 20681,
+    "confidence": null
+  },
+  {
+    "text": "人",
+    "startMs": 20744,
+    "endMs": 20869,
+    "timestampMs": 20806,
+    "confidence": null
+  },
+  {
+    "text": "也",
+    "startMs": 20869,
+    "endMs": 21078,
+    "timestampMs": 20974,
+    "confidence": null
+  },
+  {
+    "text": "是",
+    "startMs": 21078,
+    "endMs": 21329,
+    "timestampMs": 21204,
+    "confidence": null
+  },
+  {
+    "text": "这",
+    "startMs": 21329,
+    "endMs": 21455,
+    "timestampMs": 21392,
+    "confidence": null
+  },
+  {
+    "text": "么",
+    "startMs": 21455,
+    "endMs": 21539,
+    "timestampMs": 21497,
+    "confidence": null
+  },
+  {
+    "text": "想",
+    "startMs": 21539,
+    "endMs": 21664,
+    "timestampMs": 21601,
+    "confidence": null
+  },
+  {
+    "text": "的",
+    "startMs": 21664,
+    "endMs": 21706,
+    "timestampMs": 21685,
+    "confidence": null
+  },
+  {
+    "text": "。",
+    "startMs": 21706,
+    "endMs": 21873,
+    "timestampMs": 21789,
+    "confidence": null
+  },
+  {
+    "text": "可",
+    "startMs": 21873,
+    "endMs": 22333,
+    "timestampMs": 22103,
+    "confidence": null
+  },
+  {
+    "text": "导",
+    "startMs": 22333,
+    "endMs": 22501,
+    "timestampMs": 22417,
+    "confidence": null
+  },
+  {
+    "text": "航",
+    "startMs": 22501,
+    "endMs": 22668,
+    "timestampMs": 22584,
+    "confidence": null
+  },
+  {
+    "text": "说",
+    "startMs": 22668,
+    "endMs": 22793,
+    "timestampMs": 22731,
+    "confidence": null
+  },
+  {
+    "text": "的",
+    "startMs": 22793,
+    "endMs": 22835,
+    "timestampMs": 22814,
+    "confidence": null
+  },
+  {
+    "text": "十",
+    "startMs": 22835,
+    "endMs": 23086,
+    "timestampMs": 22961,
+    "confidence": null
+  },
+  {
+    "text": "分",
+    "startMs": 23086,
+    "endMs": 23254,
+    "timestampMs": 23170,
+    "confidence": null
+  },
+  {
+    "text": "钟",
+    "startMs": 23254,
+    "endMs": 23379,
+    "timestampMs": 23316,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 23379,
+    "endMs": 23421,
+    "timestampMs": 23400,
+    "confidence": null
+  },
+  {
+    "text": "是",
+    "startMs": 23421,
+    "endMs": 23923,
+    "timestampMs": 23672,
+    "confidence": null
+  },
+  {
+    "text": "刚",
+    "startMs": 23923,
+    "endMs": 24132,
+    "timestampMs": 24027,
+    "confidence": null
+  },
+  {
+    "text": "才",
+    "startMs": 24132,
+    "endMs": 24299,
+    "timestampMs": 24216,
+    "confidence": null
+  },
+  {
+    "text": "桥",
+    "startMs": 24299,
+    "endMs": 24425,
+    "timestampMs": 24362,
+    "confidence": null
+  },
+  {
+    "text": "上",
+    "startMs": 24425,
+    "endMs": 24634,
+    "timestampMs": 24529,
+    "confidence": null
+  },
+  {
+    "text": "没",
+    "startMs": 24634,
+    "endMs": 24759,
+    "timestampMs": 24697,
+    "confidence": null
+  },
+  {
+    "text": "车",
+    "startMs": 24759,
+    "endMs": 24885,
+    "timestampMs": 24822,
+    "confidence": null
+  },
+  {
+    "text": "的",
+    "startMs": 24885,
+    "endMs": 24927,
+    "timestampMs": 24906,
+    "confidence": null
+  },
+  {
+    "text": "时",
+    "startMs": 24927,
+    "endMs": 25178,
+    "timestampMs": 25052,
+    "confidence": null
+  },
+  {
+    "text": "候",
+    "startMs": 25178,
+    "endMs": 25387,
+    "timestampMs": 25282,
+    "confidence": null
+  },
+  {
+    "text": "。",
+    "startMs": 25387,
+    "endMs": 25554,
+    "timestampMs": 25471,
+    "confidence": null
+  },
+  {
+    "text": "桥",
+    "startMs": 25847,
+    "endMs": 26014,
+    "timestampMs": 25931,
+    "confidence": null
+  },
+  {
+    "text": "就",
+    "startMs": 26014,
+    "endMs": 26307,
+    "timestampMs": 26161,
+    "confidence": null
+  },
+  {
+    "text": "这",
+    "startMs": 26307,
+    "endMs": 26516,
+    "timestampMs": 26412,
+    "confidence": null
+  },
+  {
+    "text": "么",
+    "startMs": 26516,
+    "endMs": 26642,
+    "timestampMs": 26579,
+    "confidence": null
+  },
+  {
+    "text": "宽",
+    "startMs": 26642,
+    "endMs": 26767,
+    "timestampMs": 26705,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 26767,
+    "endMs": 26809,
+    "timestampMs": 26788,
+    "confidence": null
+  },
+  {
+    "text": "车",
+    "startMs": 26809,
+    "endMs": 27478,
+    "timestampMs": 27144,
+    "confidence": null
+  },
+  {
+    "text": "越",
+    "startMs": 27478,
+    "endMs": 27646,
+    "timestampMs": 27562,
+    "confidence": null
+  },
+  {
+    "text": "多",
+    "startMs": 27646,
+    "endMs": 27813,
+    "timestampMs": 27729,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 27813,
+    "endMs": 27855,
+    "timestampMs": 27834,
+    "confidence": null
+  },
+  {
+    "text": "开",
+    "startMs": 27855,
+    "endMs": 28399,
+    "timestampMs": 28127,
+    "confidence": null
+  },
+  {
+    "text": "得",
+    "startMs": 28399,
+    "endMs": 28566,
+    "timestampMs": 28482,
+    "confidence": null
+  },
+  {
+    "text": "越",
+    "startMs": 28566,
+    "endMs": 28691,
+    "timestampMs": 28629,
+    "confidence": null
+  },
+  {
+    "text": "慢",
+    "startMs": 28691,
+    "endMs": 28817,
+    "timestampMs": 28754,
+    "confidence": null
+  },
+  {
+    "text": "。",
+    "startMs": 28817,
+    "endMs": 29068,
+    "timestampMs": 28942,
+    "confidence": null
+  },
+  {
+    "text": "一",
+    "startMs": 29310,
+    "endMs": 29519,
+    "timestampMs": 29414,
+    "confidence": null
+  },
+  {
+    "text": "百",
+    "startMs": 29519,
+    "endMs": 29644,
+    "timestampMs": 29582,
+    "confidence": null
+  },
+  {
+    "text": "辆",
+    "startMs": 29644,
+    "endMs": 29770,
+    "timestampMs": 29707,
+    "confidence": null
+  },
+  {
+    "text": "车",
+    "startMs": 29770,
+    "endMs": 29979,
+    "timestampMs": 29875,
+    "confidence": null
+  },
+  {
+    "text": "全",
+    "startMs": 29979,
+    "endMs": 30188,
+    "timestampMs": 30084,
+    "confidence": null
+  },
+  {
+    "text": "挤",
+    "startMs": 30188,
+    "endMs": 30439,
+    "timestampMs": 30314,
+    "confidence": null
+  },
+  {
+    "text": "上",
+    "startMs": 30439,
+    "endMs": 30607,
+    "timestampMs": 30523,
+    "confidence": null
+  },
+  {
+    "text": "去",
+    "startMs": 30607,
+    "endMs": 30774,
+    "timestampMs": 30690,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 30774,
+    "endMs": 30816,
+    "timestampMs": 30795,
+    "confidence": null
+  },
+  {
+    "text": "足",
+    "startMs": 30816,
+    "endMs": 31150,
+    "timestampMs": 30983,
+    "confidence": null
+  },
+  {
+    "text": "足",
+    "startMs": 31150,
+    "endMs": 31401,
+    "timestampMs": 31276,
+    "confidence": null
+  },
+  {
+    "text": "开",
+    "startMs": 31401,
+    "endMs": 31569,
+    "timestampMs": 31485,
+    "confidence": null
+  },
+  {
+    "text": "了",
+    "startMs": 31569,
+    "endMs": 31736,
+    "timestampMs": 31652,
+    "confidence": null
+  },
+  {
+    "text": "半",
+    "startMs": 31736,
+    "endMs": 31861,
+    "timestampMs": 31799,
+    "confidence": null
+  },
+  {
+    "text": "个",
+    "startMs": 31861,
+    "endMs": 31987,
+    "timestampMs": 31924,
+    "confidence": null
+  },
+  {
+    "text": "小",
+    "startMs": 31987,
+    "endMs": 32154,
+    "timestampMs": 32071,
+    "confidence": null
+  },
+  {
+    "text": "时",
+    "startMs": 32154,
+    "endMs": 32322,
+    "timestampMs": 32238,
+    "confidence": null
+  },
+  {
+    "text": "。",
+    "startMs": 32322,
+    "endMs": 32447,
+    "timestampMs": 32384,
+    "confidence": null
+  },
+  {
+    "text": "我",
+    "startMs": 32447,
+    "endMs": 33116,
+    "timestampMs": 32782,
+    "confidence": null
+  },
+  {
+    "text": "们",
+    "startMs": 33116,
+    "endMs": 33284,
+    "timestampMs": 33200,
+    "confidence": null
+  },
+  {
+    "text": "一",
+    "startMs": 33284,
+    "endMs": 33409,
+    "timestampMs": 33346,
+    "confidence": null
+  },
+  {
+    "text": "百",
+    "startMs": 33409,
+    "endMs": 33535,
+    "timestampMs": 33472,
+    "confidence": null
+  },
+  {
+    "text": "个",
+    "startMs": 33535,
+    "endMs": 33702,
+    "timestampMs": 33618,
+    "confidence": null
+  },
+  {
+    "text": "人",
+    "startMs": 33702,
+    "endMs": 33827,
+    "timestampMs": 33765,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 33827,
+    "endMs": 33869,
+    "timestampMs": 33848,
+    "confidence": null
+  },
+  {
+    "text": "硬",
+    "startMs": 33869,
+    "endMs": 34162,
+    "timestampMs": 34016,
+    "confidence": null
+  },
+  {
+    "text": "是",
+    "startMs": 34162,
+    "endMs": 34455,
+    "timestampMs": 34309,
+    "confidence": null
+  },
+  {
+    "text": "把",
+    "startMs": 34455,
+    "endMs": 34622,
+    "timestampMs": 34539,
+    "confidence": null
+  },
+  {
+    "text": "最",
+    "startMs": 34622,
+    "endMs": 34748,
+    "timestampMs": 34685,
+    "confidence": null
+  },
+  {
+    "text": "快",
+    "startMs": 34748,
+    "endMs": 34915,
+    "timestampMs": 34831,
+    "confidence": null
+  },
+  {
+    "text": "的",
+    "startMs": 34915,
+    "endMs": 34957,
+    "timestampMs": 34936,
+    "confidence": null
+  },
+  {
+    "text": "路",
+    "startMs": 34957,
+    "endMs": 35250,
+    "timestampMs": 35103,
+    "confidence": null
+  },
+  {
+    "text": "堵",
+    "startMs": 35250,
+    "endMs": 35459,
+    "timestampMs": 35354,
+    "confidence": null
+  },
+  {
+    "text": "成",
+    "startMs": 35459,
+    "endMs": 35793,
+    "timestampMs": 35626,
+    "confidence": null
+  },
+  {
+    "text": "了",
+    "startMs": 35793,
+    "endMs": 35919,
+    "timestampMs": 35856,
+    "confidence": null
+  },
+  {
+    "text": "最",
+    "startMs": 35919,
+    "endMs": 36044,
+    "timestampMs": 35982,
+    "confidence": null
+  },
+  {
+    "text": "慢",
+    "startMs": 36044,
+    "endMs": 36170,
+    "timestampMs": 36107,
+    "confidence": null
+  },
+  {
+    "text": "的",
+    "startMs": 36170,
+    "endMs": 36212,
+    "timestampMs": 36191,
+    "confidence": null
+  },
+  {
+    "text": "路",
+    "startMs": 36212,
+    "endMs": 36505,
+    "timestampMs": 36358,
+    "confidence": null
+  },
+  {
+    "text": "。",
+    "startMs": 36505,
+    "endMs": 36630,
+    "timestampMs": 36567,
+    "confidence": null
+  },
+  {
+    "text": "倒",
+    "startMs": 36630,
+    "endMs": 37174,
+    "timestampMs": 36902,
+    "confidence": null
+  },
+  {
+    "text": "回",
+    "startMs": 37174,
+    "endMs": 37341,
+    "timestampMs": 37258,
+    "confidence": null
+  },
+  {
+    "text": "去",
+    "startMs": 37341,
+    "endMs": 37509,
+    "timestampMs": 37425,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 37509,
+    "endMs": 37550,
+    "timestampMs": 37529,
+    "confidence": null
+  },
+  {
+    "text": "再",
+    "startMs": 37550,
+    "endMs": 38010,
+    "timestampMs": 37780,
+    "confidence": null
+  },
+  {
+    "text": "跑",
+    "startMs": 38010,
+    "endMs": 38220,
+    "timestampMs": 38115,
+    "confidence": null
+  },
+  {
+    "text": "一",
+    "startMs": 38220,
+    "endMs": 38429,
+    "timestampMs": 38324,
+    "confidence": null
+  },
+  {
+    "text": "次",
+    "startMs": 38429,
+    "endMs": 38512,
+    "timestampMs": 38471,
+    "confidence": null
+  },
+  {
+    "text": "。",
+    "startMs": 38512,
+    "endMs": 38680,
+    "timestampMs": 38596,
+    "confidence": null
+  },
+  {
+    "text": "这",
+    "startMs": 38680,
+    "endMs": 39265,
+    "timestampMs": 38973,
+    "confidence": null
+  },
+  {
+    "text": "回",
+    "startMs": 39265,
+    "endMs": 39475,
+    "timestampMs": 39370,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 39475,
+    "endMs": 39516,
+    "timestampMs": 39495,
+    "confidence": null
+  },
+  {
+    "text": "导",
+    "startMs": 39516,
+    "endMs": 39809,
+    "timestampMs": 39663,
+    "confidence": null
+  },
+  {
+    "text": "航",
+    "startMs": 39809,
+    "endMs": 40144,
+    "timestampMs": 39976,
+    "confidence": null
+  },
+  {
+    "text": "把",
+    "startMs": 40144,
+    "endMs": 40395,
+    "timestampMs": 40269,
+    "confidence": null
+  },
+  {
+    "text": "我",
+    "startMs": 40395,
+    "endMs": 40604,
+    "timestampMs": 40499,
+    "confidence": null
+  },
+  {
+    "text": "们",
+    "startMs": 40604,
+    "endMs": 40729,
+    "timestampMs": 40667,
+    "confidence": null
+  },
+  {
+    "text": "分",
+    "startMs": 40729,
+    "endMs": 40855,
+    "timestampMs": 40792,
+    "confidence": null
+  },
+  {
+    "text": "成",
+    "startMs": 40855,
+    "endMs": 41022,
+    "timestampMs": 40939,
+    "confidence": null
+  },
+  {
+    "text": "两",
+    "startMs": 41022,
+    "endMs": 41190,
+    "timestampMs": 41106,
+    "confidence": null
+  },
+  {
+    "text": "拨",
+    "startMs": 41190,
+    "endMs": 41399,
+    "timestampMs": 41294,
+    "confidence": null
+  },
+  {
+    "text": "。",
+    "startMs": 41399,
+    "endMs": 41650,
+    "timestampMs": 41524,
+    "confidence": null
+  },
+  {
+    "text": "二",
+    "startMs": 41859,
+    "endMs": 41943,
+    "timestampMs": 41901,
+    "confidence": null
+  },
+  {
+    "text": "十",
+    "startMs": 41943,
+    "endMs": 42068,
+    "timestampMs": 42005,
+    "confidence": null
+  },
+  {
+    "text": "五",
+    "startMs": 42068,
+    "endMs": 42193,
+    "timestampMs": 42131,
+    "confidence": null
+  },
+  {
+    "text": "辆",
+    "startMs": 42193,
+    "endMs": 42319,
+    "timestampMs": 42256,
+    "confidence": null
+  },
+  {
+    "text": "车",
+    "startMs": 42319,
+    "endMs": 42486,
+    "timestampMs": 42403,
+    "confidence": null
+  },
+  {
+    "text": "过",
+    "startMs": 42486,
+    "endMs": 42695,
+    "timestampMs": 42591,
+    "confidence": null
+  },
+  {
+    "text": "桥",
+    "startMs": 42695,
+    "endMs": 42821,
+    "timestampMs": 42758,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 42821,
+    "endMs": 42863,
+    "timestampMs": 42842,
+    "confidence": null
+  },
+  {
+    "text": "十",
+    "startMs": 42863,
+    "endMs": 43281,
+    "timestampMs": 43072,
+    "confidence": null
+  },
+  {
+    "text": "五",
+    "startMs": 43281,
+    "endMs": 43574,
+    "timestampMs": 43427,
+    "confidence": null
+  },
+  {
+    "text": "分",
+    "startMs": 43574,
+    "endMs": 43658,
+    "timestampMs": 43616,
+    "confidence": null
+  },
+  {
+    "text": "钟",
+    "startMs": 43658,
+    "endMs": 43825,
+    "timestampMs": 43741,
+    "confidence": null
+  },
+  {
+    "text": "就",
+    "startMs": 43825,
+    "endMs": 43992,
+    "timestampMs": 43909,
+    "confidence": null
+  },
+  {
+    "text": "到",
+    "startMs": 43992,
+    "endMs": 44118,
+    "timestampMs": 44055,
+    "confidence": null
+  },
+  {
+    "text": "了",
+    "startMs": 44118,
+    "endMs": 44243,
+    "timestampMs": 44180,
+    "confidence": null
+  },
+  {
+    "text": "。",
+    "startMs": 44243,
+    "endMs": 44410,
+    "timestampMs": 44327,
+    "confidence": null
+  },
+  {
+    "text": "剩",
+    "startMs": 44574,
+    "endMs": 44741,
+    "timestampMs": 44657,
+    "confidence": null
+  },
+  {
+    "text": "下",
+    "startMs": 44741,
+    "endMs": 44908,
+    "timestampMs": 44825,
+    "confidence": null
+  },
+  {
+    "text": "的",
+    "startMs": 44908,
+    "endMs": 44950,
+    "timestampMs": 44929,
+    "confidence": null
+  },
+  {
+    "text": "走",
+    "startMs": 44950,
+    "endMs": 45118,
+    "timestampMs": 45034,
+    "confidence": null
+  },
+  {
+    "text": "外",
+    "startMs": 45118,
+    "endMs": 45285,
+    "timestampMs": 45201,
+    "confidence": null
+  },
+  {
+    "text": "环",
+    "startMs": 45285,
+    "endMs": 45452,
+    "timestampMs": 45369,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 45452,
+    "endMs": 45494,
+    "timestampMs": 45473,
+    "confidence": null
+  },
+  {
+    "text": "二",
+    "startMs": 45494,
+    "endMs": 45871,
+    "timestampMs": 45682,
+    "confidence": null
+  },
+  {
+    "text": "十",
+    "startMs": 45871,
+    "endMs": 46122,
+    "timestampMs": 45996,
+    "confidence": null
+  },
+  {
+    "text": "分",
+    "startMs": 46122,
+    "endMs": 46247,
+    "timestampMs": 46184,
+    "confidence": null
+  },
+  {
+    "text": "钟",
+    "startMs": 46247,
+    "endMs": 46373,
+    "timestampMs": 46310,
+    "confidence": null
+  },
+  {
+    "text": "也",
+    "startMs": 46373,
+    "endMs": 46540,
+    "timestampMs": 46456,
+    "confidence": null
+  },
+  {
+    "text": "到",
+    "startMs": 46540,
+    "endMs": 46707,
+    "timestampMs": 46624,
+    "confidence": null
+  },
+  {
+    "text": "了",
+    "startMs": 46707,
+    "endMs": 46874,
+    "timestampMs": 46791,
+    "confidence": null
+  },
+  {
+    "text": "。",
+    "startMs": 46874,
+    "endMs": 46958,
+    "timestampMs": 46916,
+    "confidence": null
+  },
+  {
+    "text": "刚",
+    "startMs": 46958,
+    "endMs": 47669,
+    "timestampMs": 47314,
+    "confidence": null
+  },
+  {
+    "text": "才",
+    "startMs": 47669,
+    "endMs": 47878,
+    "timestampMs": 47774,
+    "confidence": null
+  },
+  {
+    "text": "开",
+    "startMs": 47878,
+    "endMs": 48004,
+    "timestampMs": 47941,
+    "confidence": null
+  },
+  {
+    "text": "了",
+    "startMs": 48004,
+    "endMs": 48129,
+    "timestampMs": 48067,
+    "confidence": null
+  },
+  {
+    "text": "半",
+    "startMs": 48129,
+    "endMs": 48255,
+    "timestampMs": 48192,
+    "confidence": null
+  },
+  {
+    "text": "小",
+    "startMs": 48255,
+    "endMs": 48422,
+    "timestampMs": 48339,
+    "confidence": null
+  },
+  {
+    "text": "时",
+    "startMs": 48422,
+    "endMs": 48590,
+    "timestampMs": 48506,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 48590,
+    "endMs": 48631,
+    "timestampMs": 48610,
+    "confidence": null
+  },
+  {
+    "text": "这",
+    "startMs": 48631,
+    "endMs": 49091,
+    "timestampMs": 48861,
+    "confidence": null
+  },
+  {
+    "text": "回",
+    "startMs": 49091,
+    "endMs": 49301,
+    "timestampMs": 49196,
+    "confidence": null
+  },
+  {
+    "text": "才",
+    "startMs": 49301,
+    "endMs": 49510,
+    "timestampMs": 49405,
+    "confidence": null
+  },
+  {
+    "text": "二",
+    "startMs": 49510,
+    "endMs": 49677,
+    "timestampMs": 49593,
+    "confidence": null
+  },
+  {
+    "text": "十",
+    "startMs": 49677,
+    "endMs": 49803,
+    "timestampMs": 49740,
+    "confidence": null
+  },
+  {
+    "text": "分",
+    "startMs": 49803,
+    "endMs": 49970,
+    "timestampMs": 49886,
+    "confidence": null
+  },
+  {
+    "text": "钟",
+    "startMs": 49970,
+    "endMs": 50095,
+    "timestampMs": 50033,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 50095,
+    "endMs": 50137,
+    "timestampMs": 50116,
+    "confidence": null
+  },
+  {
+    "text": "人",
+    "startMs": 50137,
+    "endMs": 50514,
+    "timestampMs": 50325,
+    "confidence": null
+  },
+  {
+    "text": "就",
+    "startMs": 50514,
+    "endMs": 50723,
+    "timestampMs": 50618,
+    "confidence": null
+  },
+  {
+    "text": "到",
+    "startMs": 50723,
+    "endMs": 50848,
+    "timestampMs": 50786,
+    "confidence": null
+  },
+  {
+    "text": "齐",
+    "startMs": 50848,
+    "endMs": 50974,
+    "timestampMs": 50911,
+    "confidence": null
+  },
+  {
+    "text": "了",
+    "startMs": 50974,
+    "endMs": 51225,
+    "timestampMs": 51099,
+    "confidence": null
+  },
+  {
+    "text": "。",
+    "startMs": 51225,
+    "endMs": 51267,
+    "timestampMs": 51246,
+    "confidence": null
+  },
+  {
+    "text": "可",
+    "startMs": 51267,
+    "endMs": 51852,
+    "timestampMs": 51559,
+    "confidence": null
+  },
+  {
+    "text": "要",
+    "startMs": 51852,
+    "endMs": 51978,
+    "timestampMs": 51915,
+    "confidence": null
+  },
+  {
+    "text": "是",
+    "startMs": 51978,
+    "endMs": 52145,
+    "timestampMs": 52061,
+    "confidence": null
+  },
+  {
+    "text": "我",
+    "startMs": 52145,
+    "endMs": 52396,
+    "timestampMs": 52271,
+    "confidence": null
+  },
+  {
+    "text": "在",
+    "startMs": 52396,
+    "endMs": 52563,
+    "timestampMs": 52480,
+    "confidence": null
+  },
+  {
+    "text": "外",
+    "startMs": 52563,
+    "endMs": 52689,
+    "timestampMs": 52626,
+    "confidence": null
+  },
+  {
+    "text": "环",
+    "startMs": 52689,
+    "endMs": 52898,
+    "timestampMs": 52793,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 52898,
+    "endMs": 52940,
+    "timestampMs": 52919,
+    "confidence": null
+  },
+  {
+    "text": "看",
+    "startMs": 52940,
+    "endMs": 53191,
+    "timestampMs": 53065,
+    "confidence": null
+  },
+  {
+    "text": "着",
+    "startMs": 53191,
+    "endMs": 53525,
+    "timestampMs": 53358,
+    "confidence": null
+  },
+  {
+    "text": "桥",
+    "startMs": 53525,
+    "endMs": 53609,
+    "timestampMs": 53567,
+    "confidence": null
+  },
+  {
+    "text": "上",
+    "startMs": 53609,
+    "endMs": 53818,
+    "timestampMs": 53714,
+    "confidence": null
+  },
+  {
+    "text": "这",
+    "startMs": 53818,
+    "endMs": 53944,
+    "timestampMs": 53881,
+    "confidence": null
+  },
+  {
+    "text": "么",
+    "startMs": 53944,
+    "endMs": 54069,
+    "timestampMs": 54007,
+    "confidence": null
+  },
+  {
+    "text": "空",
+    "startMs": 54069,
+    "endMs": 54195,
+    "timestampMs": 54132,
+    "confidence": null
+  },
+  {
+    "text": "…",
+    "startMs": 54195,
+    "endMs": 54362,
+    "timestampMs": 54278,
+    "confidence": null
+  },
+  {
+    "text": "…",
+    "startMs": 54362,
+    "endMs": 54446,
+    "timestampMs": 54404,
+    "confidence": null
+  },
+  {
+    "text": "你",
+    "startMs": 54446,
+    "endMs": 54990,
+    "timestampMs": 54718,
+    "confidence": null
+  },
+  {
+    "text": "猜",
+    "startMs": 54990,
+    "endMs": 55115,
+    "timestampMs": 55052,
+    "confidence": null
+  },
+  {
+    "text": "，",
+    "startMs": 55115,
+    "endMs": 55157,
+    "timestampMs": 55136,
+    "confidence": null
+  },
+  {
+    "text": "我",
+    "startMs": 55157,
+    "endMs": 55450,
+    "timestampMs": 55303,
+    "confidence": null
+  },
+  {
+    "text": "还",
+    "startMs": 55450,
+    "endMs": 55701,
+    "timestampMs": 55575,
+    "confidence": null
+  },
+  {
+    "text": "忍",
+    "startMs": 55701,
+    "endMs": 55826,
+    "timestampMs": 55763,
+    "confidence": null
+  },
+  {
+    "text": "得",
+    "startMs": 55826,
+    "endMs": 55952,
+    "timestampMs": 55889,
+    "confidence": null
+  },
+  {
+    "text": "住",
+    "startMs": 55952,
+    "endMs": 56077,
+    "timestampMs": 56014,
+    "confidence": null
+  },
+  {
+    "text": "吗",
+    "startMs": 56077,
+    "endMs": 56244,
+    "timestampMs": 56161,
+    "confidence": null
+  },
+  {
+    "text": "？",
+    "startMs": 56244,
+    "endMs": 56286,
+    "timestampMs": 56265,
+    "confidence": null
+  }
+]

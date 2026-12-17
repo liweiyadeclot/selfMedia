@@ -1,0 +1,31 @@
+# Local tools, environment variables and credentials
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+*.exe
+*.dll
+*.pyc
+__pycache__/
+.venv/
+node_modules/
+node_modules
+.cache/
+.DS_Store
+Thumbs.db
+preview-status.json
+
+# Keep the edit lists and review sheets. Ignore downloaded speech models,
+# binaries, audio caches, individual key frames and temporary renders.
+/work/*
+!/work/lines.json
+!/work/navigation*/
+!/work/queue-v*/
+/work/*/*
+!/work/*/edit.json
+!/work/*/frames.json
+!/work/*/proof.png
